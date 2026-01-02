@@ -229,6 +229,6 @@ docker compose up -d
 
 ## Questions?
 
-If you have questions about the requirements or get stuck, please reach out to your ACE Parking contact. We're happy to clarify anything that's unclear.
+If you have questions about the requirements or get stuck, please reach out to your ACE Parking contact, please do not add issues to this repo. We're happy to clarify anything that's unclear.
 
 Good luck!
